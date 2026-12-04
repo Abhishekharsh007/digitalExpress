@@ -1,0 +1,29 @@
+{
+  "name": "digitalexpress",
+  "version": "1.0.0",
+  "description": "A simple manager for different menu orders.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Abhishekharsh007/digitalExpress.git"
+  },
+  "keywords": [
+    "express",
+    "menu"
+  ],
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Abhishekharsh007/digitalExpress/issues"
+  },
+  "homepage": "https://github.com/Abhishekharsh007/digitalExpress#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
