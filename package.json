@@ -21,6 +21,7 @@
   },
   "homepage": "https://github.com/Abhishekharsh007/digitalExpress#readme",
   "dependencies": {
+    "dotenv": "^18.0.10",
     "express": "^5.3.0"
   },
   "devDependencies": {
